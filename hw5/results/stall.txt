@@ -1,0 +1,13 @@
+Spin Version 6.5.2 -- 6 December 2019
+
+Модель: stall
+  no_error     PASS  errors=0  stored=3
+  one_pending  PASS  errors=0  stored=3
+  valid_ack    PASS  errors=0  stored=3
+  reply        FAIL  errors=1  stored=4
+pan:1: acceptance cycle (at depth 4)
+IDLE -> WAITING (pending=1)
+WAITING -> WAITING (pending=1)
+<<<<<START OF CYCLE>>>>>
+WAITING -> WAITING (pending=1)
+  finish_ack   PASS  errors=0  stored=4

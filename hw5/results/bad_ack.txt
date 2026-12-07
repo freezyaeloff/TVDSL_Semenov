@@ -1,0 +1,18 @@
+Spin Version 6.5.2 -- 6 December 2019
+
+Модель: bad_ack
+  no_error     FAIL  errors=1  stored=5
+pan:1: assertion violated  !( !((phase!=1))) (at depth 4)
+IDLE -> ACK (pending=0)
+ACK -> ERROR (pending=0)
+  one_pending  PASS  errors=0  stored=5
+  valid_ack    FAIL  errors=1  stored=4
+pan:1: assertion violated  !( !(( !((phase==2))||(pending==1)))) (at depth 2)
+IDLE -> ACK (pending=0)
+  reply        PASS  errors=0  stored=6
+  finish_ack   FAIL  errors=1  stored=6
+pan:1: acceptance cycle (at depth 4)
+IDLE -> ACK (pending=0)
+ACK -> ERROR (pending=0)
+<<<<<START OF CYCLE>>>>>
+ERROR -> ERROR (pending=0)

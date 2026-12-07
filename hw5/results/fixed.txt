@@ -1,0 +1,8 @@
+Spin Version 6.5.2 -- 6 December 2019
+
+Модель: fixed
+  no_error     PASS  errors=0  stored=3
+  one_pending  PASS  errors=0  stored=3
+  valid_ack    PASS  errors=0  stored=3
+  reply        PASS  errors=0  stored=4
+  finish_ack   PASS  errors=0  stored=4
